@@ -2,14 +2,14 @@
 
 <div align="center">
 
-[![License](https://img.shields.io/badge/License-Free_Personal_&_Commercial-emerald?style=for-the-badge)](#license)
-[![Format](https://img.shields.io/badge/Format-XLSX_%2B_Sheets-blue?style=for-the-badge&logo=microsoft-excel)](https://jumpertheme.gumroad.com/l/wquiba)
+[![License](https://img.shields.io/badge/License-MIT_&_Commercial-emerald?style=for-the-badge)](#license)
+[![Format](https://img.shields.io/badge/Format-XLSX_%2B_Sheets-blue?style=for-the-badge&logo=microsoft-excel)](https://jumpertheme.gumroad.com/l/freelancer-client-finance-hub)
 [![Formulas](https://img.shields.io/badge/Formulas-148_Dynamic-purple?style=for-the-badge)](#features)
 [![Macros](https://img.shields.io/badge/VBA%20%2F%20Macros-Zero%20(Safe)-green?style=for-the-badge)](#features)
 
 ### The all-in-one business management and financial spreadsheet engineered for freelancers, consultants, and independent agencies.
 
-[📥 **Free Instant Download ($0+)**](https://jumpertheme.gumroad.com/l/wquiba) • [💎 **Upgrade to FinFlow Pro Wealth OS (50% Off)**](https://jumpertheme.gumroad.com/l/finflow-pro-wealth-os/WOO5)
+[🌐 **Free Live Rate Calculator (MIT)**](https://tolga571.github.io/sololedger-lite/) • [⚡ **SoloLedger Pro Bundle ($2.40 w/ SOLO40)**](https://jumpertheme.gumroad.com/l/sololedger-pro/SOLO40) • [📊 **FreelanceOS ($3)**](https://jumpertheme.gumroad.com/l/freelance-os-sheet) • [💎 **FinFlow Pro ($5)**](https://jumpertheme.gumroad.com/l/finflow-pro-wealth-os)
 
 </div>
 
@@ -38,19 +38,20 @@ Engineered with **148 dynamic formulas** and **zero VBA macros** — works 100% 
 
 ---
 
-## 📥 Instant Free Download
+## 📥 Downloads & Pro Bundles
 
-This template is offered as a **Pay What You Want ($0 minimum)** resource for the freelance community:
-
-👉 **[Download Now on Gumroad (100% Free)](https://jumpertheme.gumroad.com/l/wquiba)**
+- **Free MIT Interactive Hourly Rate Calculator:** [tolga571.github.io/sololedger-lite](https://tolga571.github.io/sololedger-lite/) ([GitHub Repo](https://github.com/tolga571/sololedger-lite))
+- **SoloLedger Pro (`$2.40` w/ code `SOLO40`):** [Offline EN/TR Web App (PDF Invoices) + 28-Formula Excel + Obsidian Vault](https://jumpertheme.gumroad.com/l/sololedger-pro/SOLO40)
+- **FreelanceOS (`$3`):** [Bookkeeping & Tax Prep Spreadsheet](https://jumpertheme.gumroad.com/l/freelance-os-sheet)
+- **Full 8-Sheet Client & Finance Hub (`$19`):** [Download on Gumroad](https://jumpertheme.gumroad.com/l/freelancer-client-finance-hub)
 
 ---
 
 ## 🚀 Looking for Complete Personal Wealth & Budget Management?
 
-If you need automated net worth tracking, debt snowball repayment engines, and stock/crypto portfolio tracking alongside your business finances, check out **FinFlow Pro**:
+If you need automated net worth tracking, debt snowball repayment engines, and portfolio tracking alongside your business finances, check out **FinFlow Pro (`$5`)**:
 
-👉 **[FinFlow Pro — Personal Wealth & Budget Operating System](https://jumpertheme.gumroad.com/l/finflow-pro-wealth-os/WOO5)** *(Use code `WOO5` for 50% OFF)*
+👉 **[FinFlow Pro — Personal Wealth & Budget Operating System ($5)](https://jumpertheme.gumroad.com/l/finflow-pro-wealth-os)**
 
 ---
 
